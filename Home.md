@@ -15,3 +15,4 @@
 |SL.NO|PROJECT IDEAS|FUNCTION/WORKING|COMPONENTS|MECHANISM/PRINCIPLE|LINK/SITE|NAME ROLL NUMBER|TEAM MEMBERS NAME,ROLL NUMBER|
 |-----|-------------|----------------|----------|-------------------|---------|----------------|-----------------------------|
 |05   |Namkeen mixing machine|Namkeen mixing machine spreads the masala evenly in large scale|Mixing drum,mixing blades,electric motor|https://youtu.be/P0wsn5NLm9g|Shraddha Sawakar|Shraddha,Pallavi,Praful,Mohammed aminuddin|
+|06|Automatic dough kneading machine|Kneading machine kneads the dough evenly|Mixing bowl,shafts for kneading|https://youtu.be/STRJWqOQOZE|Shraddha Sawakar|Shraddha,Pallavi,Praful,Mohammed Aminuddin|
