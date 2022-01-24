@@ -16,3 +16,7 @@
 |-----|-------------|----------------|----------|-------------------|---------|----------------|-----------------------------|
 |05   |Namkeen mixing machine|Namkeen mixing machine spreads the masala evenly in large scale|Mixing drum,mixing blades,electric motor|Mixing mechanism|https://youtu.be/P0wsn5NLm9g|Shraddha Sawakar|Shraddha,Pallavi,Praful,Mohammed aminuddin|
 |06|Automatic dough kneading machine|Kneading machine kneads the dough evenly|Mixing bowl,shafts for kneading|Kneading|https://youtu.be/STRJWqOQOZE|Shraddha Sawakar|Shraddha,Pallavi,Praful,Mohammed Aminuddin|
+|Sl.no|Project IDEAS|FUNCTION\ WORKING|Components|
+|-----|-------------|-----------------|----------|
+|07|Mixer grinder|It is used in cooking it grinds and mixes the food|Motor,Spinning blades,Jar|Grinding| | Mohammed Aminuddin|Mohammed aminuddin,praful,pallavi,shraddha|
+|08|Agitator|it is used for mixing different substance ranging from liquid to gas to solid it is used in pharmaceatical|
