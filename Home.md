@@ -18,5 +18,5 @@
 
 |Sl.no|Project IDEAS|FUNCTION/ WORKING|Components|Mechanism/Principle|link/site|Name|Team members name|
 |-----|-------------|-----------------|----------|-------------------|---------|----|-----------------|
-|07|Mixer grinder|It is used in cooking it grinds and mixes the food|Motor,Spinning blades,Jar|Grinding| |https://youtu.be/xQNoXY12NfU | Mohammed Aminuddin|Mohammed aminuddin,praful,pallavi,shraddha|
+|07|Mixer grinder|It is used in cooking it grinds and mixes the food|Motor,Spinning blades,Jar|Grinding |https://youtu.be/xQNoXY12NfU | Mohammed Aminuddin|Mohammed aminuddin,Praful,Pallavi,Shraddha|
 |08|Agitator|it is used for mixing different substance ranging from liquid to gas to solid it is used in pharmaceatical|Impellar shaft,mechanical seal motor and gear| |https://youtu.be/CALMgUmQDWA|Mohammed Aminuddin|Mohammed aminuddin,Praful,Pallavi,Shraddha|
